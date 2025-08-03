@@ -1,0 +1,30 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "This is a express server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web",
+    "server",
+    "express",
+    "node",
+    "api"
+  ],
+  "author": "Sakshi Walukar",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SakshiWalukar/Nodepro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SakshiWalukar/Nodepro/issues"
+  },
+  "homepage": "https://github.com/SakshiWalukar/Nodepro#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {}
+}
